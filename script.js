@@ -28,3 +28,18 @@ document.addEventListener("keydown", function (event) {
         menuToggle.focus();
     }
 });
+
+// Intro splash: lock scroll briefly, click to skip, then remove it
+const portfolioIntro = document.getElementById("portfolioIntro");
+
+if (portfolioIntro) {
+    document.body.classList.add("intro-active");
+
+    const dismissIntro = function () {
+        portfolioIntro.remove();
+        document.body.classList.remove("intro-active");
+    };
+
+    portfolioIntro.addEventListener("click", dismissIntro);
+    setTimeout(dismissIntro, 2600);
+}
