@@ -1,4 +1,3 @@
-
 const menuToggle = document.getElementById("menuToggle");
 const navLinks = document.getElementById("navLinks");
 
@@ -19,3 +18,13 @@ document.querySelectorAll(".nav-links a").forEach(function (link) {
 
 document.getElementById("year").textContent =
     new Date().getFullYear();
+
+// Close the mobile menu with the Escape key
+document.addEventListener("keydown", function (event) {
+    if (event.key === "Escape" && navLinks.classList.contains("active")) {
+        navLinks.classList.remove("active");
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.textContent = "☰";
+        menuToggle.focus();
+    }
+});
