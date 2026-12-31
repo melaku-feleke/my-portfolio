@@ -7,13 +7,13 @@
 }
 
 :root {
-    --background: #09090f;
-    --surface: #12121d;
-    --card: #171725;
-    --purple: #a855f7;
-    --purple-light: #c084fc;
+    --background: #070b14;
+    --surface: #0d1526;
+    --card: #111c30;
+    --purple: #14b8a6;
+    --purple-light: #5eead4;
     --white: #ffffff;
-    --gray: #a1a1aa;
+    --gray: #a8b3c7;
 }
 
 body {
@@ -36,8 +36,8 @@ a {
 
 /* NAVIGATION */
 header {
-    background: rgba(9, 9, 15, 0.95);
-    border-bottom: 1px solid #222230;
+    background: rgba(7, 11, 20, 0.92);
+    border-bottom: 1px solid #1e2a44;
     position: sticky;
     top: 0;
     z-index: 1000;
@@ -119,7 +119,7 @@ header {
 
 .hero h2 {
     font-size: 23px;
-    color: #d4d4d8;
+    color: #dbe4f3;
     margin-bottom: 20px;
 }
 
@@ -151,7 +151,7 @@ header {
 }
 
 .primary-btn:hover {
-    background: #9333ea;
+    background: #0d9488;
     transform: translateY(-4px);
 }
 
@@ -191,15 +191,15 @@ header {
     height: 300px;
     border-radius: 50%;
     padding: 8px;
-    background: linear-gradient(135deg, var(--purple), #312e81);
-    box-shadow: 0 0 60px rgba(168, 85, 247, 0.2);
+    background: linear-gradient(135deg, #2dd4bf, #2563eb);
+    box-shadow: 0 0 60px rgba(20, 184, 166, 0.2);
 }
 
 .profile-placeholder {
     width: 100%;
     height: 100%;
     border-radius: 50%;
-    background: #1c1c2c;
+    background: #0f1a2e;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -222,7 +222,7 @@ header {
     bottom: 0;
     left: -35px;
     background: var(--card);
-    border: 1px solid #343044;
+    border: 1px solid #263653;
     border-radius: 12px;
     padding: 12px 18px;
     display: flex;
@@ -273,11 +273,11 @@ header {
     background: var(--card);
     padding: 25px;
     border-radius: 12px;
-    border: 1px solid #29293a;
+    border: 1px solid #22304d;
 }
 
 .about-card p {
-    border-bottom: 1px solid #303040;
+    border-bottom: 1px solid #263653;
     padding-bottom: 12px;
 }
 
@@ -295,7 +295,7 @@ header {
 .skill-card {
     background: var(--card);
     padding: 30px 20px;
-    border: 1px solid #29293a;
+    border: 1px solid #22304d;
     border-radius: 12px;
     transition: 0.3s;
 }
@@ -328,7 +328,7 @@ header {
 
 .project-card {
     background: var(--card);
-    border: 1px solid #29293a;
+    border: 1px solid #22304d;
     padding: 28px;
     border-radius: 12px;
     transition: 0.3s;
@@ -363,7 +363,7 @@ header {
 }
 
 .tags span {
-    background: #292039;
+    background: #0b2e2a;
     color: var(--purple-light);
     font-size: 10px;
     padding: 5px 10px;
@@ -404,7 +404,7 @@ header {
 .contact-content {
     background: var(--card);
     padding: 45px 25px;
-    border: 1px solid #29293a;
+    border: 1px solid #22304d;
     border-radius: 12px;
     text-align: center;
 }
@@ -418,8 +418,8 @@ header {
 
 /* FOOTER */
 footer {
-    background: #06060a;
-    border-top: 1px solid #222230;
+    background: #05080f;
+    border-top: 1px solid #1e2a44;
     padding: 25px 6%;
     display: flex;
     justify-content: space-between;
@@ -481,7 +481,7 @@ footer a {
         background: var(--surface);
         flex-direction: column;
         text-align: center;
-        border-bottom: 1px solid #29293a;
+        border-bottom: 1px solid #22304d;
     }
 
     .nav-links.active {
@@ -548,8 +548,8 @@ footer a {
     display: block;
 }
 .contact-card {
-    background: #191824;
-    border: 1px solid #302b3d;
+    background: #111c30;
+    border: 1px solid #263653;
     border-radius: 14px;
     padding: 45px 25px;
     text-align: center;
@@ -561,7 +561,7 @@ footer a {
 }
 
 .contact-card p {
-    color: #aaa7b5;
+    color: #a8b3c7;
     margin-bottom: 25px;
 }
 
@@ -583,17 +583,17 @@ footer a {
 }
 
 .contact-item i {
-    color: #a855f7;
+    color: #14b8a6;
     font-size: 20px;
 }
 
 .contact-item:hover {
-    color: #a855f7;
+    color: #14b8a6;
 }
 
 .contact-btn {
     display: inline-block;
-    background: #a855f7;
+    background: #14b8a6;
     color: white;
     padding: 14px 25px;
     border-radius: 8px;
@@ -632,7 +632,7 @@ footer a {
 
 .section-subtitle {
     display: inline-block;
-    color: #b65cff;
+    color: #2dd4bf;
     font-size: 12px;
     font-weight: 700;
     letter-spacing: 3px;
@@ -646,11 +646,11 @@ footer a {
 }
 
 .section-header h2 span {
-    color: #a855f7;
+    color: #14b8a6;
 }
 
 .section-header p {
-    color: #aaa7b5;
+    color: #a8b3c7;
     font-size: 15px;
     line-height: 1.7;
     max-width: 600px;
@@ -675,8 +675,8 @@ footer a {
 
 
 .skill-card {
-    background: #191824;
-    border: 1px solid #302b3d;
+    background: #111c30;
+    border: 1px solid #263653;
     border-radius: 14px;
     padding: 25px 20px;
     min-width: 0;
@@ -689,8 +689,8 @@ footer a {
 
 .skill-card:hover {
     transform: translateY(-6px);
-    border-color: #a855f7;
-    box-shadow: 0 10px 30px rgba(168, 85, 247, 0.12);
+    border-color: #14b8a6;
+    box-shadow: 0 10px 30px rgba(20, 184, 166, 0.12);
 }
 
 
@@ -709,7 +709,7 @@ footer a {
 
 
 .skill-card p {
-    color: #aaa7b5;
+    color: #a8b3c7;
     font-size: 13px;
     line-height: 1.7;
     margin: 0 0 12px;
@@ -723,9 +723,9 @@ footer a {
 }
 
 .skill-tags span {
-    background: rgba(168, 85, 247, 0.13);
-    color: #c5a0ff;
-    border: 1px solid rgba(168, 85, 247, 0.25);
+    background: rgba(20, 184, 166, 0.13);
+    color: #5eead4;
+    border: 1px solid rgba(20, 184, 166, 0.25);
     padding: 6px 10px;
     border-radius: 6px;
     font-size: 11px;
@@ -744,13 +744,13 @@ footer a {
 }
 
 .practicing {
-    color: #c5a0ff;
-    background: rgba(168, 85, 247, 0.15);
+    color: #5eead4;
+    background: rgba(20, 184, 166, 0.15);
 }
 
 .learning {
-    color: #a8b5ff;
-    background: rgba(100, 120, 255, 0.15);
+    color: #7dd3fc;
+    background: rgba(56, 189, 248, 0.15);
 }
 
 
@@ -828,7 +828,7 @@ button:focus-visible {
 .contact-icon {
     width: 20px;
     height: 20px;
-    color: #a855f7;
+    color: #14b8a6;
     flex-shrink: 0;
 }
 
@@ -945,7 +945,7 @@ body.intro-active {
 .portfolio-intro {
     overflow: hidden;
     background:
-        radial-gradient(circle at 50% 45%, rgba(168, 85, 247, 0.22), transparent 55%),
+        radial-gradient(circle at 50% 45%, rgba(20, 184, 166, 0.22), transparent 55%),
         var(--background);
 }
 
@@ -955,8 +955,8 @@ body.intro-active {
     position: absolute;
     inset: -60px;
     background-image:
-        linear-gradient(rgba(168, 85, 247, 0.07) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(168, 85, 247, 0.07) 1px, transparent 1px);
+        linear-gradient(rgba(20, 184, 166, 0.07) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(20, 184, 166, 0.07) 1px, transparent 1px);
     background-size: 60px 60px;
     -webkit-mask-image: radial-gradient(circle at center, black 30%, transparent 72%);
     mask-image: radial-gradient(circle at center, black 30%, transparent 72%);
@@ -969,7 +969,7 @@ body.intro-active {
     width: 420px;
     height: 420px;
     border-radius: 50%;
-    background: radial-gradient(circle, rgba(168, 85, 247, 0.35), transparent 65%);
+    background: radial-gradient(circle, rgba(20, 184, 166, 0.35), transparent 65%);
     filter: blur(30px);
     animation: intro-glow-pulse 2s ease-in-out infinite;
 }
@@ -1002,7 +1002,7 @@ body.intro-active {
     margin-left: -5px;
     border-radius: 50%;
     background: var(--purple-light);
-    box-shadow: 0 0 16px 4px rgba(168, 85, 247, 0.8);
+    box-shadow: 0 0 16px 4px rgba(20, 184, 166, 0.8);
 }
 
 .intro-name {
@@ -1030,13 +1030,13 @@ body.intro-active {
     -webkit-background-clip: text;
     background-clip: text;
     color: transparent;
-    filter: drop-shadow(0 0 26px rgba(168, 85, 247, 0.65));
+    filter: drop-shadow(0 0 26px rgba(20, 184, 166, 0.65));
     animation: intro-letter-right 0.9s cubic-bezier(0.2, 0.9, 0.25, 1.2) 0.12s both;
 }
 
 .intro-line {
     margin-top: 10px;
-    box-shadow: 0 0 14px rgba(168, 85, 247, 0.8);
+    box-shadow: 0 0 14px rgba(20, 184, 166, 0.8);
 }
 
 @keyframes intro-letter-left {
@@ -1056,12 +1056,12 @@ body.intro-active {
     from {
         opacity: 0;
         transform: translateX(70px) scale(0.85);
-        filter: blur(10px) drop-shadow(0 0 26px rgba(168, 85, 247, 0.65));
+        filter: blur(10px) drop-shadow(0 0 26px rgba(20, 184, 166, 0.65));
     }
     to {
         opacity: 1;
         transform: translateX(0) scale(1);
-        filter: blur(0) drop-shadow(0 0 26px rgba(168, 85, 247, 0.65));
+        filter: blur(0) drop-shadow(0 0 26px rgba(20, 184, 166, 0.65));
     }
 }
 
@@ -1148,7 +1148,7 @@ body.intro-active {
 }
 
 .intro-f {
-    background: linear-gradient(160deg, #d4d4d8 0%, #71717a 55%, #3f3f46 100%);
+    background: linear-gradient(160deg, #dbe4f3 0%, #71717a 55%, #3f3f46 100%);
     -webkit-background-clip: text;
     background-clip: text;
     filter: drop-shadow(0 0 24px rgba(255, 255, 255, 0.22));
@@ -1187,4 +1187,65 @@ body.intro-active {
     .skills-grid-professional {
         grid-template-columns: 1fr;
     }
+}
+
+/* ==============================
+   COLOR REFRESH — DEEP NAVY, TEAL & AMBER
+============================== */
+
+:root {
+    --accent-amber: #fbbf24;
+}
+
+body {
+    background-image:
+        radial-gradient(circle at 15% 0%, rgba(20, 184, 166, 0.10), transparent 42%),
+        radial-gradient(circle at 85% 20%, rgba(37, 99, 235, 0.12), transparent 45%);
+    background-attachment: fixed;
+}
+
+/* Amber punctuation accents */
+.logo span,
+.project-number {
+    color: var(--accent-amber);
+}
+
+.section-subtitle,
+.intro,
+.section-label {
+    color: var(--purple-light);
+}
+
+/* Teal buttons need dark text for contrast */
+.primary-btn,
+.contact-btn {
+    color: #04201b;
+}
+
+.primary-btn:hover,
+.contact-btn:hover {
+    background: #2dd4bf;
+    color: #04201b;
+}
+
+.secondary-btn {
+    border-color: rgba(45, 212, 191, 0.55);
+    color: var(--purple-light);
+}
+
+.secondary-btn:hover {
+    background: rgba(20, 184, 166, 0.14);
+    color: #99f6e4;
+}
+
+/* Card hover glow in teal */
+.skill-card:hover,
+.project-card:hover {
+    border-color: rgba(45, 212, 191, 0.65);
+    box-shadow: 0 12px 32px rgba(20, 184, 166, 0.14);
+}
+
+::selection {
+    background: rgba(45, 212, 191, 0.35);
+    color: #ffffff;
 }
