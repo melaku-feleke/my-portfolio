@@ -1110,3 +1110,64 @@ body.intro-active {
 .intro-name .intro-letter {
     color: transparent;
 }
+
+/* ==============================
+   INTRO SPLASH — DARK MONOCHROME
+============================== */
+
+.portfolio-intro {
+    background:
+        radial-gradient(circle at 50% 45%, rgba(255, 255, 255, 0.09), transparent 55%),
+        #050505;
+}
+
+.portfolio-intro::before {
+    background-image:
+        linear-gradient(rgba(255, 255, 255, 0.06) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.06) 1px, transparent 1px);
+}
+
+.intro-glow {
+    background: radial-gradient(circle, rgba(255, 255, 255, 0.16), transparent 65%);
+}
+
+.intro-ring {
+    border-color: rgba(255, 255, 255, 0.35);
+}
+
+.intro-ring::after {
+    background: #ffffff;
+    box-shadow: 0 0 16px 4px rgba(255, 255, 255, 0.55);
+}
+
+.intro-m {
+    background: linear-gradient(160deg, #ffffff 30%, #a3a3ad 90%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    filter: drop-shadow(0 0 22px rgba(255, 255, 255, 0.28));
+}
+
+.intro-f {
+    background: linear-gradient(160deg, #d4d4d8 0%, #71717a 55%, #3f3f46 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    filter: drop-shadow(0 0 24px rgba(255, 255, 255, 0.22));
+}
+
+.intro-line {
+    background: linear-gradient(90deg, #52525b, #ffffff, #52525b);
+    box-shadow: 0 0 14px rgba(255, 255, 255, 0.45);
+}
+
+@keyframes intro-letter-right {
+    from {
+        opacity: 0;
+        transform: translateX(70px) scale(0.85);
+        filter: blur(10px) drop-shadow(0 0 24px rgba(255, 255, 255, 0.22));
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0) scale(1);
+        filter: blur(0) drop-shadow(0 0 24px rgba(255, 255, 255, 0.22));
+    }
+}
