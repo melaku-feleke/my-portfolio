@@ -937,3 +937,176 @@ body.intro-active {
         display: none;
     }
 }
+
+/* ==============================
+   INTRO SPLASH — GRAPHIC UPGRADE
+============================== */
+
+.portfolio-intro {
+    overflow: hidden;
+    background:
+        radial-gradient(circle at 50% 45%, rgba(168, 85, 247, 0.22), transparent 55%),
+        var(--background);
+}
+
+/* Faint animated grid that fades out toward the edges */
+.portfolio-intro::before {
+    content: "";
+    position: absolute;
+    inset: -60px;
+    background-image:
+        linear-gradient(rgba(168, 85, 247, 0.07) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(168, 85, 247, 0.07) 1px, transparent 1px);
+    background-size: 60px 60px;
+    -webkit-mask-image: radial-gradient(circle at center, black 30%, transparent 72%);
+    mask-image: radial-gradient(circle at center, black 30%, transparent 72%);
+    animation: intro-grid-drift 6s linear infinite;
+}
+
+/* Soft pulsing glow behind the monogram */
+.intro-glow {
+    position: absolute;
+    width: 420px;
+    height: 420px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(168, 85, 247, 0.35), transparent 65%);
+    filter: blur(30px);
+    animation: intro-glow-pulse 2s ease-in-out infinite;
+}
+
+.intro-content {
+    position: relative;
+    animation: none;
+}
+
+/* Rotating dashed ring around MF */
+.intro-ring {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 300px;
+    height: 300px;
+    margin: -170px 0 0 -150px;
+    border-radius: 50%;
+    border: 1px dashed rgba(192, 132, 252, 0.45);
+    animation: intro-ring-spin 14s linear infinite, intro-fade-in 1s ease both;
+}
+
+.intro-ring::after {
+    content: "";
+    position: absolute;
+    top: -5px;
+    left: 50%;
+    width: 9px;
+    height: 9px;
+    margin-left: -5px;
+    border-radius: 50%;
+    background: var(--purple-light);
+    box-shadow: 0 0 16px 4px rgba(168, 85, 247, 0.8);
+}
+
+.intro-name {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    letter-spacing: 6px;
+}
+
+.intro-letter {
+    display: inline-block;
+}
+
+.intro-m {
+    background: linear-gradient(160deg, #ffffff 30%, #c9c9d6 90%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    filter: drop-shadow(0 0 22px rgba(255, 255, 255, 0.25));
+    animation: intro-letter-left 0.9s cubic-bezier(0.2, 0.9, 0.25, 1.2) both;
+}
+
+.intro-f {
+    background: linear-gradient(160deg, #e9d5ff 0%, var(--purple-light) 45%, var(--purple) 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    filter: drop-shadow(0 0 26px rgba(168, 85, 247, 0.65));
+    animation: intro-letter-right 0.9s cubic-bezier(0.2, 0.9, 0.25, 1.2) 0.12s both;
+}
+
+.intro-line {
+    margin-top: 10px;
+    box-shadow: 0 0 14px rgba(168, 85, 247, 0.8);
+}
+
+@keyframes intro-letter-left {
+    from {
+        opacity: 0;
+        transform: translateX(-70px) scale(0.85);
+        filter: blur(10px) drop-shadow(0 0 22px rgba(255, 255, 255, 0.25));
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0) scale(1);
+        filter: blur(0) drop-shadow(0 0 22px rgba(255, 255, 255, 0.25));
+    }
+}
+
+@keyframes intro-letter-right {
+    from {
+        opacity: 0;
+        transform: translateX(70px) scale(0.85);
+        filter: blur(10px) drop-shadow(0 0 26px rgba(168, 85, 247, 0.65));
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0) scale(1);
+        filter: blur(0) drop-shadow(0 0 26px rgba(168, 85, 247, 0.65));
+    }
+}
+
+@keyframes intro-ring-spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes intro-fade-in {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes intro-glow-pulse {
+    0%, 100% {
+        transform: scale(1);
+        opacity: 0.75;
+    }
+    50% {
+        transform: scale(1.18);
+        opacity: 1;
+    }
+}
+
+@keyframes intro-grid-drift {
+    to {
+        transform: translate(60px, 60px);
+    }
+}
+
+@media (max-width: 600px) {
+    .intro-ring {
+        width: 230px;
+        height: 230px;
+        margin: -135px 0 0 -115px;
+    }
+
+    .intro-glow {
+        width: 300px;
+        height: 300px;
+    }
+}
+
+/* Gradient letters need transparent text color */
+.intro-name .intro-letter {
+    color: transparent;
+}
