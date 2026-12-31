@@ -1249,3 +1249,12 @@ body {
     background: rgba(45, 212, 191, 0.35);
     color: #ffffff;
 }
+
+/* Hero speciality line */
+.hero-role {
+    color: var(--purple-light);
+    font-size: clamp(19px, 2.6vw, 24px);
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin: -6px 0 20px;
+}
