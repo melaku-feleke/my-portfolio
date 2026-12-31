@@ -43,3 +43,18 @@ if (portfolioIntro) {
     portfolioIntro.addEventListener("click", dismissIntro);
     setTimeout(dismissIntro, 2600);
 }
+
+// Copy email address button with feedback
+const copyEmailBtn = document.querySelector("[data-copy-email]");
+
+if (copyEmailBtn && navigator.clipboard) {
+    copyEmailBtn.addEventListener("click", function () {
+        navigator.clipboard.writeText(copyEmailBtn.dataset.copyEmail).then(function () {
+            const original = copyEmailBtn.textContent;
+            copyEmailBtn.textContent = "Email Copied ✓";
+            setTimeout(function () {
+                copyEmailBtn.textContent = original;
+            }, 2000);
+        });
+    });
+}

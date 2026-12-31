@@ -1258,3 +1258,94 @@ body {
     letter-spacing: 1px;
     margin: -6px 0 20px;
 }
+
+/* ==============================
+   CONTACT — REVISED
+============================== */
+
+.contact-intro {
+    color: var(--gray);
+    max-width: 560px;
+    font-size: 15px;
+    margin: -18px 0 36px;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.contact-method {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    background: var(--card);
+    border: 1px solid #263653;
+    border-radius: 14px;
+    padding: 22px;
+    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contact-method:hover {
+    transform: translateY(-4px);
+    border-color: rgba(45, 212, 191, 0.65);
+    box-shadow: 0 12px 32px rgba(20, 184, 166, 0.14);
+}
+
+.contact-method .contact-icon {
+    width: 26px;
+    height: 26px;
+    color: #2dd4bf;
+}
+
+.contact-method-text {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.contact-method-label {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--purple-light);
+}
+
+.contact-method-value {
+    font-size: 15px;
+    font-weight: 500;
+    color: var(--white);
+    overflow-wrap: anywhere;
+}
+
+.contact-method-arrow {
+    margin-left: auto;
+    color: var(--accent-amber);
+    font-size: 18px;
+    transition: transform 0.3s ease;
+}
+
+.contact-method:hover .contact-method-arrow {
+    transform: translate(3px, -3px);
+}
+
+.contact-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 32px;
+}
+
+.copy-email-btn {
+    cursor: pointer;
+    font-family: inherit;
+    background: transparent;
+}
+
+@media (max-width: 700px) {
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+}
